@@ -25,7 +25,7 @@ Monitoring & alerting platform with anti-flapping detection, real-time WebSocket
 
 ## 🌐 Find Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/charles-auguste-ndiaye) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ndiaye.charles@proton.me) [![resume](https://img.shields.io/badge/Resume-PDF-007EC6?logo=adobe-acrobat-reader&logoColor=white)](https://github.com/ncharles11/ncharles11/raw/main/CV_CHARLES_DL_EN.pdf) [![Malt](https://img.shields.io/badge/Malt-FF6F61?logo=data:image/svg+xml;base64,&logoColor=white)](https://www.malt.fr/profile/charlesndiaye)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/charles-auguste-ndiaye) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ndiaye.charles@proton.me) [![resume](https://img.shields.io/badge/Resume-PDF-007EC6?logo=adobe-acrobat-reader&logoColor=white)](https://github.com/ncharles11/ncharles11/raw/main/CV_CHARLES_DL_EN.pdf) [![Malt](https://img.shields.io/badge/Malt-FF6F61?logo=data:image/svg+xml;base64,&logoColor=white)](https://www.malt.fr/profile/charlesndiaye) [![Website](https://img.shields.io/website](https://nrcde.xyz)
 
 ---
 
