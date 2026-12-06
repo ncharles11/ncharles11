@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Charles Ndiaye, Backend Python Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111c24"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2dd4bf" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#0d1117" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#fade)"/>
+
+  <!-- service graph, right side -->
+  <g stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M880 70 L980 130 L1090 80"/>
+    <path d="M980 130 L960 205 L1080 190"/>
+    <path d="M1090 80 L1080 190"/>
+  </g>
+  <g fill="#0d1117" stroke="#2dd4bf" stroke-width="2">
+    <rect x="862" y="56" width="36" height="28" rx="6"/>
+    <rect x="962" y="116" width="36" height="28" rx="6"/>
+    <rect x="1072" y="66" width="36" height="28" rx="6"/>
+    <rect x="942" y="191" width="36" height="28" rx="6"/>
+    <rect x="1062" y="176" width="36" height="28" rx="6"/>
+  </g>
+  <circle cx="980" cy="130" r="4" fill="#2dd4bf"/>
+
+  <!-- accent bar -->
+  <rect x="64" y="62" width="6" height="104" rx="3" fill="#2dd4bf"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="92" y="106" fill="#e6edf3" font-size="46" font-weight="700">Charles Ndiaye</text>
+    <text x="92" y="146" fill="#2dd4bf" font-size="22" font-weight="600">Backend Python Developer</text>
+    <text x="92" y="174" fill="#8b949e" font-size="17">FastAPI · Clean architecture · PostgreSQL · DevOps</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="92" y="214" fill="#8b949e"><tspan fill="#2dd4bf">$</tspan> status --open-to "CDI" --based "Lyon, FR"</text>
+  </g>
+</svg>
