@@ -4,23 +4,23 @@
   <text x="38" y="38" fill="#2dd4bf" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="58" width="332" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="58" width="180.64" height="10" fill="#3178c6"/>
-    <rect x="204.64" y="58" width="79.62" height="10" fill="#3572A5"/>
-    <rect x="284.26" y="58" width="26.79" height="10" fill="#e34c26"/>
-    <rect x="311.05" y="58" width="17.61" height="10" fill="#DA5B0B"/>
-    <rect x="328.67" y="58" width="10.53" height="10" fill="#A97BFF"/>
-    <rect x="339.20" y="58" width="6.82" height="10" fill="#663399"/>
-    <rect x="346.02" y="58" width="5.54" height="10" fill="#336790"/>
-    <rect x="351.56" y="58" width="4.44" height="10" fill="#fcb32c"/>
+    <rect x="24.00" y="58" width="183.29" height="10" fill="#3178c6"/>
+    <rect x="207.29" y="58" width="76.09" height="10" fill="#3572A5"/>
+    <rect x="283.39" y="58" width="27.12" height="10" fill="#e34c26"/>
+    <rect x="310.51" y="58" width="17.83" height="10" fill="#DA5B0B"/>
+    <rect x="328.34" y="58" width="10.66" height="10" fill="#A97BFF"/>
+    <rect x="339.00" y="58" width="6.90" height="10" fill="#663399"/>
+    <rect x="345.90" y="58" width="5.61" height="10" fill="#336790"/>
+    <rect x="351.50" y="58" width="4.50" height="10" fill="#fcb32c"/>
   </g>
   <circle cx="30" cy="96" r="5" fill="#3178c6"/>
-  <text x="42" y="100" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">TypeScript <tspan fill="#8b949e">54.4%</tspan></text>
+  <text x="42" y="100" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">TypeScript <tspan fill="#8b949e">55.2%</tspan></text>
   <circle cx="200" cy="96" r="5" fill="#3572A5"/>
-  <text x="212" y="100" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Python <tspan fill="#8b949e">24.0%</tspan></text>
+  <text x="212" y="100" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Python <tspan fill="#8b949e">22.9%</tspan></text>
   <circle cx="30" cy="126" r="5" fill="#e34c26"/>
-  <text x="42" y="130" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">HTML <tspan fill="#8b949e">8.1%</tspan></text>
+  <text x="42" y="130" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">HTML <tspan fill="#8b949e">8.2%</tspan></text>
   <circle cx="200" cy="126" r="5" fill="#DA5B0B"/>
-  <text x="212" y="130" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Jupyter Notebook <tspan fill="#8b949e">5.3%</tspan></text>
+  <text x="212" y="130" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Jupyter Notebook <tspan fill="#8b949e">5.4%</tspan></text>
   <circle cx="30" cy="156" r="5" fill="#A97BFF"/>
   <text x="42" y="160" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Kotlin <tspan fill="#8b949e">3.2%</tspan></text>
   <circle cx="200" cy="156" r="5" fill="#663399"/>
@@ -28,6 +28,6 @@
   <circle cx="30" cy="186" r="5" fill="#336790"/>
   <text x="42" y="190" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">PLpgSQL <tspan fill="#8b949e">1.7%</tspan></text>
   <circle cx="200" cy="186" r="5" fill="#fcb32c"/>
-  <text x="212" y="190" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">MDX <tspan fill="#8b949e">1.3%</tspan></text>
-  <text x="360" y="246" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" text-anchor="end">Updated 2026-12-08</text>
+  <text x="212" y="190" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">MDX <tspan fill="#8b949e">1.4%</tspan></text>
+  <text x="360" y="246" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" text-anchor="end">Updated 2026-12-09</text>
 </svg>
